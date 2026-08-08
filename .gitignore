@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+abc_app.db
+storage/*
+.streamlit/secrets.toml
